@@ -1,13 +1,23 @@
-# https://git-scm.com/docs/gitignore
-# folders
-_
+# app
 
+# https://git-scm.com/docs/gitignore
 # files
-setup
-/ops/.env.dev
-/ops/.env.prod
-/ops/docker/pin
-/src/.env
+dclm-*
+dles-*
+dmt-*
+dtc-*
+gck-*
+bld-*
+.cache*
+.claude*
+**/*.env*
+**/.DS_Store*
+ops/k8s/app.yml
+ops/k8s/ing.yml
+ops/k8s/hpa.yml
+ops/k8s/minion.yml
+ops/k8s/secret.yml
+ops/k8s/external-secret.yml
 
 # folders
 _
